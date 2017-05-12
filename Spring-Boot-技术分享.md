@@ -1,9 +1,11 @@
 ### 1.Spring Boot 搭建
+推荐入门视频：[2小时学会SpringBoot](http://www.imooc.com/learn/767)
 
-```
-graph LR
-A-->B
-```
+推荐使用IDEA
+
+1.操作步骤会下次写....
+
+
 ### 2.Spring Boot 打包运行与部署
 
 ##### 启动命令：
@@ -51,3 +53,5 @@ source stop.sh
 echo start application  
 source start.sh
 ```
+### 3.Spring Boot jpa
+
